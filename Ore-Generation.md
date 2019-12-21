@@ -5,5 +5,7 @@ These are generated using the following information table.
 ### Heights
 * **Copper**: 40 ~ 90
 * **Tin**: 20 ~ 80
-
-**More ores coming soon!**
+* **Lead**: 0 ~ 30
+* **Silver**: 0 ~ 30
+* **Nickel**: 0 ~ 24
+* **Uranium**: 0 ~ 18
