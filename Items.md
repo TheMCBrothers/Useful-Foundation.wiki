@@ -2,33 +2,23 @@ These are the items that this mod added. There are gears, plates, etc. for all m
 
 Every item is listed below
 
-### Iron - _Added in 1.15.1-0.0.1_
-* Dust
-* Plate
-* Gear
+### Hammer
+* _Added in 1.15.1-0.1.0_
+* Use this hammer to craft plates in the crafting table
 
-### Gold - _Added in 1.15.1-0.0.1_
-* Dust
-* Plate
-* Gear
+## Metal items
 
-### Copper - _Added in 1.15.1-0.0.1_
-* Ingot
-* Nugget
-* Dust
-* Plate
-* Gear
+### Ingots
+* Copper, Tin, Bronze, Nickel, Invar, Lead, Silver, Electrum, Uranium
 
-### Tin - _Added in 1.15.1-0.0.1_
-* Ingot
-* Nugget
-* Dust
-* Plate
-* Gear
+### Nuggets
+* Copper, Tin, Bronze, Nickel, Invar, Lead, Silver, Electrum, Uranium
 
-### Bronze - _Added in 1.15.1-0.0.1_
-* Ingot
-* Nugget
-* Dust
-* Plate
-* Gear
+### Dusts
+* Iron, Gold, Copper, Tin, Bronze, Nickel, Invar, Lead, Silver, Electrum, Uranium
+
+### Gears
+* Iron, Gold, Copper, Tin, Bronze, Nickel, Invar, Lead, Silver, Electrum, Uranium
+
+### Plates
+* Iron, Gold, Copper, Tin, Bronze, Nickel, Invar, Lead, Silver, Electrum, Uranium
